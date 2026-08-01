@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Docker / data volumes
+pgdata/
+redisdata/
+prometheus-data/
+grafana-data/
+ollama-data/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local env overrides
+.env
+.env.local
+
+# VCR cassettes containing real API responses go under tests/fixtures and ARE committed;
+# anything dropped elsewhere (e.g. ad hoc debugging) should not be
+*.cassette.local.yaml
