@@ -1,0 +1,24 @@
+# Starter set of NYC neighborhoods to track. Extend as needed — this list
+# drives which neighborhoods tier-2 scraping and tier-3 enrichment cover.
+- borough: Queens
+  name: Astoria
+- borough: Queens
+  name: Long Island City
+- borough: Queens
+  name: Sunnyside
+- borough: Brooklyn
+  name: Williamsburg
+- borough: Brooklyn
+  name: Bushwick
+- borough: Brooklyn
+  name: Park Slope
+- borough: Brooklyn
+  name: Crown Heights
+- borough: Brooklyn
+  name: Bed-Stuy
+- borough: Manhattan
+  name: Harlem
+- borough: Manhattan
+  name: Washington Heights
+- borough: Manhattan
+  name: Inwood

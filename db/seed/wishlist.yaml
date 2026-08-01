@@ -1,0 +1,27 @@
+# Personal apartment-hunt wishlist. `rule` is matched against a listing's
+# raw_payload/derived fields by app/services/scoring.py (weighted sum -> 0-1
+# composite score). Edit freely — this is meant to be tuned to taste.
+- label: Within budget
+  weight: 3.0
+  rule:
+    max_price_cents: 320000  # $3,200/mo
+- label: At least 1 bedroom
+  weight: 2.0
+  rule:
+    min_bedrooms: 1
+- label: Has dishwasher
+  weight: 1.0
+  rule:
+    dishwasher: true
+- label: Has in-unit laundry
+  weight: 1.5
+  rule:
+    in_unit_laundry: true
+- label: Good transit proximity
+  weight: 1.5
+  rule:
+    min_transit_proximity_score: 0.6
+- label: Reasonable street parking
+  weight: 1.0
+  rule:
+    min_parking_ease_score: 0.4
