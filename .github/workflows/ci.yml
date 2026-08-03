@@ -62,7 +62,12 @@ jobs:
         run: uv run ruff format --check .
 
       - name: mypy --strict
-        run: uv run mypy app db tests --strict
+        # scripts/render_status_page.py only, not the whole scripts/ dir --
+        # it runs unattended in the pages job below so it's held to the same
+        # bar as app/db/tests; scripts/refresh_fixtures.py is a one-off
+        # manual capture tool that was never part of this bar (see its
+        # docstring) and pulling it in is unrelated scope creep.
+        run: uv run mypy app db scripts/render_status_page.py tests --strict
 
       - name: pytest
         # --cov-fail-under=0 temporarily overrides pyproject's 80% gate: the

@@ -1,0 +1,62 @@
+name: Pages
+
+# Independent of the "CI" workflow deliberately: this should keep updating
+# the dashboard (including showing real test failures) even on a red build,
+# not go stale exactly when something breaks and the status page matters most.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # scripts/render_status_page.py reads recent git log
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+        with:
+          version: "0.11.16"
+
+      - name: Set up Python
+        run: uv python install
+
+      - name: Install dependencies
+        run: uv sync --frozen --group localdata
+
+      - name: Run tests for the dashboard's numbers
+        # Intentionally not a gate (see the "on:" comment above) -- the
+        # dashboard should render pass/fail counts either way, never go
+        # stale because the suite went red.
+        run: uv run pytest --no-cov -q --junitxml=junit.xml || true
+
+      - name: Render status page
+        run: uv run python scripts/render_status_page.py junit.xml site
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
