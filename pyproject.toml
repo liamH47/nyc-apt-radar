@@ -29,6 +29,15 @@ dev = [
     "fakeredis>=2.26.1",
     "types-PyYAML>=6.0.12",
 ]
+# Local-only staging phase (see docs/local-data-phase.md) — pandas/pyarrow are
+# NOT part of the production image; this group retires once Docker's back and
+# app/local_pipeline.py is replaced by real Postgres writes.
+localdata = [
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "pandas-stubs>=2.2",
+    "pyproj>=3.7",
+]
 
 [tool.ruff]
 line-length = 100

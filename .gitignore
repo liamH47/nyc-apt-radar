@@ -15,6 +15,10 @@ prometheus-data/
 grafana-data/
 ollama-data/
 
+# Local Parquet staging (see docs/local-data-phase.md) -- temporary substitute
+# for Postgres while Docker is unavailable; never meant to be committed.
+data/
+
 # Editors / OS
 .vscode/
 .idea/
