@@ -1,11 +1,16 @@
 """Tier-1 ingestion: pull NYC rental listings from the RentCast free tier
-(50 calls/month — call at most once/night, see docs/data-sourcing-and-ethics.md)
-and push them onto the `listings.raw` Redis stream for the processor to
-validate and upsert.
+(50 calls/month, see docs/data-sourcing-and-ethics.md for the combined
+cadence budget) and push them onto the `listings.raw` Redis stream for the
+processor to validate and upsert.
+
+Two cadences, both driven by infra/ofelia/config.ini (not branching in this
+file): "zip_targeted" (the 6 explicitly tracked zips, every 3rd night) and
+"citywide" (breadth supplement via RentCastClient.fetch_citywide, weekly).
 """
 
 import logging
-from typing import Any
+import sys
+from typing import Any, Literal
 
 import redis
 
@@ -40,7 +45,7 @@ def _to_listing_in(raw: dict[str, Any], run_id: str) -> ListingIn:
     )
 
 
-def main() -> None:
+def main(mode: Literal["zip_targeted", "citywide"] = "zip_targeted") -> None:
     logging.basicConfig(level=logging.INFO)
     redis_client = redis.Redis.from_url(settings.redis_url)
 
@@ -50,7 +55,11 @@ def main() -> None:
 
         with stage(session, run, "fetch_rentcast"):
             with RentCastClient() as rentcast:
-                raw_listings = rentcast.fetch_rental_listings()
+                raw_listings = (
+                    rentcast.fetch_citywide()
+                    if mode == "citywide"
+                    else rentcast.fetch_rental_listings()
+                )
 
             fetched = 0
             for raw in raw_listings:
@@ -70,4 +79,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    main("citywide" if "citywide" in sys.argv[1:] else "zip_targeted")

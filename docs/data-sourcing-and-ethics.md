@@ -8,14 +8,29 @@ This is the one part of the stack with real ToS/legal exposure. Read this before
 [RentCast](https://rentcast.io) free "Developer" tier: **50 API calls/month**. This is the
 binding constraint, not NYC coverage (RentCast covers NYC zip-level rental listings).
 
-- Call **at most once per night** — one call covering target NYC zip codes via the rental
-  listings search endpoint (up to ~500 results/call). ~14 calls for the full vacation window,
-  leaving headroom for build-day testing.
+- Two cadences, both scheduled in `infra/ofelia/config.ini` (see `app/jobs/fetch_rentcast.py`):
+  - **Zip-targeted**, every 3rd night: one call per tracked zip via
+    `RentCastClient.fetch_rental_listings` (`DEFAULT_ZIP_CODES`, currently 6 zips) — 6
+    calls/run, ~5 runs over a 2-week window ≈ 30 calls.
+  - **Citywide**, weekly: one call via `RentCastClient.fetch_citywide` (`city`+`state`
+    params, up to ~500 results/call) as a breadth supplement so neighborhoods outside
+    `DEFAULT_ZIP_CODES` aren't entirely unrepresented — ~2 calls over 2 weeks.
+  - Combined ≈ 32/50 over a 2-week window, leaving headroom for build-day testing. (An
+    earlier version of this doc assumed `fetch_rental_listings` made exactly one call
+    total; it actually makes one call *per zip*, which is why this is two throttled
+    cadences instead of one nightly call.)
 - All dev/test iteration uses **recorded VCR cassettes** (`vcrpy`) of real responses, captured
-  once. Never burn real quota outside the actual nightly scheduled job.
+  once. Never burn real quota outside the actual scheduled jobs.
 - **If NYC coverage proves insufficient on the free tier**: do not chase a second vendor
   mid-build. Re-weight toward tiers 2 and 3 as primary sources, keep RentCast for whatever
   partial coverage it has, and note the substitution here with a date.
+- **`RentCastClient.fetch_market_stats` (`/markets`) is built and tested but NOT scheduled
+  in `infra/ofelia/config.ini` yet** — `app/jobs/load_market_stats.py` is Tier B: ready to
+  run, gated on `settings.rentcast_api_key`, but deliberately left unwired until a key
+  exists and it's re-validated against a real response (see the job's docstring). It would
+  add one more call per tracked neighborhood (11, once scheduled) on top of the ≈32/50
+  above — **recompute the combined budget before adding it to the cron config**, don't just
+  turn it on.
 
 ## Tier 2 — Low-risk aggregate scraping (secondary)
 

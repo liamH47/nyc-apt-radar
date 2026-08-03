@@ -1,4 +1,4 @@
-from typing import Any
+from typing import Any, Literal
 
 import httpx
 
@@ -20,6 +20,13 @@ DEFAULT_ZIP_CODES = [
 ]
 
 
+def _extract_results(payload: Any) -> list[dict[str, Any]]:
+    result: list[dict[str, Any]] = (
+        payload if isinstance(payload, list) else payload.get("results", [])
+    )
+    return result
+
+
 class RentCastClient:
     def __init__(self, api_key: str | None = None, timeout: float = 30.0) -> None:
         self._api_key = api_key if api_key is not None else settings.rentcast_api_key
@@ -30,18 +37,58 @@ class RentCastClient:
         )
 
     def fetch_rental_listings(self, zip_codes: list[str] | None = None) -> list[dict[str, Any]]:
-        """One call per zip code in the free-tier /listings/rental/long-term endpoint.
-        Callers are responsible for staying within the monthly quota — see
-        docs/data-sourcing-and-ethics.md."""
+        """One call per zip code in the free-tier /listings/rental/long-term endpoint —
+        len(zip_codes) calls, not one. Callers are responsible for staying within the
+        monthly quota — see docs/data-sourcing-and-ethics.md for the cadence this is
+        budgeted against."""
         results: list[dict[str, Any]] = []
         for zip_code in zip_codes or DEFAULT_ZIP_CODES:
             response = self._client.get(
                 "/listings/rental/long-term", params={"zipCode": zip_code, "status": "Active"}
             )
             response.raise_for_status()
-            payload = response.json()
-            results.extend(payload if isinstance(payload, list) else payload.get("results", []))
+            results.extend(_extract_results(response.json()))
         return results
+
+    def fetch_citywide(
+        self, city: str = "New York", state: str = "NY", limit: int = 500
+    ) -> list[dict[str, Any]]:
+        """One call covering the whole city via city+state params (up to ~500
+        results/call) — a breadth supplement to fetch_rental_listings's fixed
+        zip list, which only ever sees the neighborhoods already tracked in
+        DEFAULT_ZIP_CODES. See docs/data-sourcing-and-ethics.md for the
+        combined cadence budget."""
+        response = self._client.get(
+            "/listings/rental/long-term",
+            params={"city": city, "state": state, "status": "Active", "limit": limit},
+        )
+        response.raise_for_status()
+        return _extract_results(response.json())
+
+    def fetch_market_stats(
+        self,
+        zip_code: str,
+        data_type: Literal["All", "Sale", "Rental"] = "Rental",
+        history_range_months: int = 6,
+    ) -> dict[str, Any]:
+        """GET /markets -- aggregate rent + listing-velocity stats for one
+        zip code, segmented by bedroom count (`rentalData.dataByBedrooms[]`).
+        Response shape confirmed against RentCast's public API reference
+        (developers.rentcast.io/reference/market-statistics) but NOT yet
+        against a real captured response -- no API key exists yet to
+        spike-test it (see docs/data-sourcing-and-ethics.md). Re-validate
+        against a real response the moment the key exists."""
+        response = self._client.get(
+            "/markets",
+            params={
+                "zipCode": zip_code,
+                "dataType": data_type,
+                "historyRange": history_range_months,
+            },
+        )
+        response.raise_for_status()
+        result: dict[str, Any] = response.json()
+        return result
 
     def close(self) -> None:
         self._client.close()
