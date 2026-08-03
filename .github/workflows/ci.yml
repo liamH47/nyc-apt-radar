@@ -50,7 +50,10 @@ jobs:
         run: uv python install
 
       - name: Install dependencies
-        run: uv sync --frozen
+        # --group localdata pulls in pandas/pyarrow/pyproj: app/local_pipeline.py
+        # and the app/jobs/load_*.py Tier-3 jobs import them, so the default
+        # sync alone can't even collect those test modules.
+        run: uv sync --frozen --group localdata
 
       - name: Ruff lint
         run: uv run ruff check .

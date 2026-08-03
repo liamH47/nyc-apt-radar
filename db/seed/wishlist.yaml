@@ -25,3 +25,29 @@
   weight: 1.0
   rule:
     min_parking_ease_score: 0.4
+# Examples of the neighborhood-factor rule keys added in migration 0002 (see
+# app/services/scoring.py's _RULE_EVALUATORS and app/jobs/records.py's
+# FactorType). min_safety_score and min_transit_connectivity_score resolve
+# against real data today (app/jobs/load_safety_and_noise.py,
+# load_transit_connectivity.py); min_walkability_score would always be
+# None/skipped this phase (no job populates walkability yet, see
+# docs/local-data-phase.md) so it isn't included here as a live example.
+- label: Reasonably safe
+  weight: 2.0
+  rule:
+    min_safety_score: 0.5
+- label: Well-connected to the subway
+  weight: 1.5
+  rule:
+    min_transit_connectivity_score: 0.5
+# commute_minutes is only ever populated by the method='google_routes' path,
+# which needs a Google Cloud key that doesn't exist yet (see
+# app/jobs/load_transit_connectivity.py) -- this rule is always None/skipped
+# for now, same "present as a seam" status as min_walkability_score above.
+# It'll start resolving the moment that key exists, with no code change here.
+- label: Under 40 min to Flatiron/Union Square
+  weight: 2.0
+  rule:
+    max_commute_minutes_to_hub:
+      hub_name: "Flatiron/Union Square"
+      minutes: 40
