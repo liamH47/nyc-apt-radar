@@ -1,0 +1,55 @@
+# NYC tech-industry employment clusters, researched this session (see
+# docs/local-data-phase.md). Coordinates are this-session approximate
+# estimates (rough geographic center of each named district), not
+# independently verified — spot-check before relying on them for anything
+# precision-sensitive, same caveat as db/seed/neighborhoods.yaml's centroids.
+- name: Flatiron/Union Square
+  borough: Manhattan
+  category: tech_hub
+  lat: 40.7359
+  lon: -73.9911
+- name: Chelsea
+  borough: Manhattan
+  category: tech_hub
+  lat: 40.7465
+  lon: -74.0014
+- name: SoHo/Hudson Square
+  borough: Manhattan
+  category: tech_hub
+  lat: 40.7253
+  lon: -74.0053
+- name: Hudson Yards
+  borough: Manhattan
+  category: tech_hub
+  lat: 40.7539
+  lon: -74.0027
+- name: Financial District
+  borough: Manhattan
+  category: tech_hub
+  lat: 40.7075
+  lon: -74.0113
+- name: DUMBO
+  borough: Brooklyn
+  category: tech_hub
+  lat: 40.7033
+  lon: -73.9894
+- name: Downtown Brooklyn
+  borough: Brooklyn
+  category: tech_hub
+  lat: 40.6926
+  lon: -73.9857
+- name: Brooklyn Navy Yard
+  borough: Brooklyn
+  category: tech_hub
+  lat: 40.7020
+  lon: -73.9707
+- name: Williamsburg
+  borough: Brooklyn
+  category: tech_hub
+  lat: 40.7081
+  lon: -73.9571
+- name: Long Island City
+  borough: Queens
+  category: tech_hub
+  lat: 40.7447
+  lon: -73.9485

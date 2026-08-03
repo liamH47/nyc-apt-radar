@@ -9,7 +9,7 @@ from typing import Any
 import yaml
 from sqlalchemy.dialects.postgresql import insert as pg_insert
 
-from app.db.models import Neighborhood, WishlistCriterion
+from app.db.models import JobHub, Neighborhood, WishlistCriterion
 from app.db.session import get_session
 
 SEED_DIR = Path(__file__).parent
@@ -28,6 +28,14 @@ def seed_neighborhoods() -> None:
         session.execute(stmt)
 
 
+def seed_job_hubs() -> None:
+    rows = _load("job_hubs.yaml")
+    with get_session() as session:
+        stmt = pg_insert(JobHub).values(rows)
+        stmt = stmt.on_conflict_do_nothing(index_elements=["name"])
+        session.execute(stmt)
+
+
 def seed_wishlist() -> None:
     rows = _load("wishlist.yaml")
     with get_session() as session:
@@ -39,6 +47,7 @@ def seed_wishlist() -> None:
 
 def main() -> None:
     seed_neighborhoods()
+    seed_job_hubs()
     seed_wishlist()
     print("Seed complete.")
 

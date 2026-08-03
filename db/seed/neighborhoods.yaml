@@ -1,24 +1,74 @@
 # Starter set of NYC neighborhoods to track. Extend as needed — this list
 # drives which neighborhoods tier-2 scraping and tier-3 enrichment cover.
+#
+# centroid_lat/centroid_lon are this-session approximate estimates (rough
+# geographic center, not population-weighted), not independently verified —
+# spot-check before relying on them for anything precision-sensitive. They're
+# what every geo-bucketing job (safety/noise/parking/transit factors) uses to
+# assign point data to a neighborhood, via nearest-centroid matching (see
+# app/services/geo.py::assign_to_nearest) since neighborhoods only have a
+# point, not a polygon boundary.
+#
+# zip_codes is one standard/well-known USPS zip per neighborhood (added this
+# session) -- these are stable postal facts, not estimates, but haven't been
+# cross-checked against RentCast's actual per-zip coverage (worth a second
+# pass once a RentCast API key exists and app/jobs/load_market_stats.py can
+# be run for real). Many of these neighborhoods span more than one zip in
+# reality; only the single most-representative one is tracked for now, same
+# "extend deliberately" spirit as app/clients/rentcast.py's DEFAULT_ZIP_CODES
+# (which this list backfills — see app/jobs/load_market_stats.py).
 - borough: Queens
   name: Astoria
+  centroid_lat: 40.7643
+  centroid_lon: -73.9235
+  zip_codes: ["11102"]
 - borough: Queens
   name: Long Island City
+  centroid_lat: 40.7447
+  centroid_lon: -73.9485
+  zip_codes: ["11101"]
 - borough: Queens
   name: Sunnyside
+  centroid_lat: 40.7433
+  centroid_lon: -73.9196
+  zip_codes: ["11104"]
 - borough: Brooklyn
   name: Williamsburg
+  centroid_lat: 40.7081
+  centroid_lon: -73.9571
+  zip_codes: ["11211"]
 - borough: Brooklyn
   name: Bushwick
+  centroid_lat: 40.6958
+  centroid_lon: -73.9171
+  zip_codes: ["11221"]
 - borough: Brooklyn
   name: Park Slope
+  centroid_lat: 40.6710
+  centroid_lon: -73.9814
+  zip_codes: ["11215"]
 - borough: Brooklyn
   name: Crown Heights
+  centroid_lat: 40.6694
+  centroid_lon: -73.9422
+  zip_codes: ["11213"]
 - borough: Brooklyn
   name: Bed-Stuy
+  centroid_lat: 40.6872
+  centroid_lon: -73.9418
+  zip_codes: ["11216"]
 - borough: Manhattan
   name: Harlem
+  centroid_lat: 40.8116
+  centroid_lon: -73.9465
+  zip_codes: ["10026"]
 - borough: Manhattan
   name: Washington Heights
+  centroid_lat: 40.8417
+  centroid_lon: -73.9393
+  zip_codes: ["10032"]
 - borough: Manhattan
   name: Inwood
+  centroid_lat: 40.8677
+  centroid_lon: -73.9212
+  zip_codes: ["10034"]
