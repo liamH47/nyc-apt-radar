@@ -32,6 +32,19 @@ class Neighborhood(Base):
     name: Mapped[str] = mapped_column(Text, nullable=False)
     centroid_lat: Mapped[Decimal | None] = mapped_column(Numeric)
     centroid_lon: Mapped[Decimal | None] = mapped_column(Numeric)
+    zip_codes: Mapped[list[str] | None] = mapped_column(ARRAY(Text))
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class JobHub(Base):
+    __tablename__ = "job_hubs"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    name: Mapped[str] = mapped_column(Text, unique=True, nullable=False)
+    borough: Mapped[str] = mapped_column(Text, nullable=False)
+    lat: Mapped[Decimal] = mapped_column(Numeric, nullable=False)
+    lon: Mapped[Decimal] = mapped_column(Numeric, nullable=False)
+    category: Mapped[str] = mapped_column(Text, nullable=False)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
 
 
@@ -158,6 +171,88 @@ class NeighborhoodScrapeSnapshot(Base):
     was_blocked: Mapped[bool] = mapped_column(Boolean, default=False)
 
 
+class NeighborhoodFactor(Base):
+    __tablename__ = "neighborhood_factors"
+    __table_args__ = (
+        CheckConstraint(
+            "factor_type IN "
+            "('walkability','transit_connectivity','safety','noise','tree_canopy',"
+            "'grocery_access')"
+        ),
+        UniqueConstraint("neighborhood_id", "run_id", "factor_type"),
+    )
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    neighborhood_id: Mapped[int | None] = mapped_column(ForeignKey("neighborhoods.id"))
+    run_id: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("pipeline_runs.id"))
+    factor_type: Mapped[str] = mapped_column(Text, nullable=False)
+    score: Mapped[Decimal | None] = mapped_column(Numeric)
+    raw_value: Mapped[Decimal | None] = mapped_column(Numeric)
+    raw_unit: Mapped[str | None] = mapped_column(Text)
+    source_dataset: Mapped[str | None] = mapped_column(Text)
+    computed_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now()
+    )
+
+
+class NeighborhoodCommuteTime(Base):
+    __tablename__ = "neighborhood_commute_times"
+    __table_args__ = (
+        CheckConstraint("method IN ('gtfs_proxy','google_routes')"),
+        UniqueConstraint("neighborhood_id", "job_hub_id", "run_id", "method"),
+    )
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    neighborhood_id: Mapped[int | None] = mapped_column(ForeignKey("neighborhoods.id"))
+    job_hub_id: Mapped[int | None] = mapped_column(ForeignKey("job_hubs.id"))
+    run_id: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("pipeline_runs.id"))
+    method: Mapped[str] = mapped_column(Text, nullable=False)
+    transit_score: Mapped[Decimal | None] = mapped_column(Numeric)
+    commute_minutes: Mapped[Decimal | None] = mapped_column(Numeric)
+    computed_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now()
+    )
+
+
+class RentBenchmark(Base):
+    __tablename__ = "rent_benchmarks"
+    __table_args__ = (
+        CheckConstraint("bedroom_type IN ('studio','1br','2br','3br','4br','5br','6br_plus')"),
+        CheckConstraint("source IN ('rentcast_markets','census_acs','streeteasy_dashboard')"),
+        UniqueConstraint("neighborhood_id", "bedroom_type", "source", "run_id"),
+    )
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    neighborhood_id: Mapped[int | None] = mapped_column(ForeignKey("neighborhoods.id"))
+    run_id: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("pipeline_runs.id"))
+    bedroom_type: Mapped[str] = mapped_column(Text, nullable=False)
+    source: Mapped[str] = mapped_column(Text, nullable=False)
+    median_rent_cents: Mapped[int | None] = mapped_column(Integer)
+    average_rent_cents: Mapped[int | None] = mapped_column(Integer)
+    sample_size: Mapped[int | None] = mapped_column(Integer)
+    period: Mapped[str | None] = mapped_column(Text)
+    loaded_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class NeighborhoodMarketStats(Base):
+    __tablename__ = "neighborhood_market_stats"
+    __table_args__ = (UniqueConstraint("neighborhood_id", "bedroom_type", "run_id"),)
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    neighborhood_id: Mapped[int | None] = mapped_column(ForeignKey("neighborhoods.id"))
+    run_id: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("pipeline_runs.id"))
+    bedroom_type: Mapped[str] = mapped_column(Text, nullable=False)
+    source: Mapped[str] = mapped_column(Text, nullable=False, default="rentcast_markets")
+    median_days_on_market: Mapped[Decimal | None] = mapped_column(Numeric)
+    average_days_on_market: Mapped[Decimal | None] = mapped_column(Numeric)
+    new_listings_count: Mapped[int | None] = mapped_column(Integer)
+    total_listings_count: Mapped[int | None] = mapped_column(Integer)
+    median_rent_cents: Mapped[int | None] = mapped_column(Integer)
+    average_rent_cents: Mapped[int | None] = mapped_column(Integer)
+    period: Mapped[str | None] = mapped_column(Text)
+    loaded_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
 class NeighborhoodScore(Base):
     __tablename__ = "neighborhood_scores"
 
@@ -166,6 +261,14 @@ class NeighborhoodScore(Base):
     run_id: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("pipeline_runs.id"))
     transit_proximity_score: Mapped[Decimal | None] = mapped_column(Numeric)
     parking_ease_score: Mapped[Decimal | None] = mapped_column(Numeric)
+    walkability_score: Mapped[Decimal | None] = mapped_column(Numeric)
+    transit_connectivity_score: Mapped[Decimal | None] = mapped_column(Numeric)
+    safety_score: Mapped[Decimal | None] = mapped_column(Numeric)
+    noise_score: Mapped[Decimal | None] = mapped_column(Numeric)
+    tree_canopy_score: Mapped[Decimal | None] = mapped_column(Numeric)
+    grocery_access_score: Mapped[Decimal | None] = mapped_column(Numeric)
+    overall_desirability_score: Mapped[Decimal | None] = mapped_column(Numeric)
+    score_components: Mapped[dict[str, object] | None] = mapped_column(JSONB)
     computed_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), server_default=func.now()
     )
@@ -181,6 +284,8 @@ class ListingScore(Base):
     transit_score: Mapped[Decimal | None] = mapped_column(Numeric)
     parking_score: Mapped[Decimal | None] = mapped_column(Numeric)
     composite_score: Mapped[Decimal | None] = mapped_column(Numeric)
+    value_score: Mapped[Decimal | None] = mapped_column(Numeric)
+    score_components: Mapped[dict[str, object] | None] = mapped_column(JSONB)
     computed_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), server_default=func.now()
     )
