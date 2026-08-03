@@ -1,0 +1,872 @@
+[
+  {
+    "objectid": "309",
+    "meter_number": "4152084",
+    "status": "Active",
+    "pay_by_cell_number": "426968",
+    "meter_hours": "2HR Pas Mon-Sat 0900-1900",
+    "facility": "On Street",
+    "borough": "Queens",
+    "on_street": "29 STREET",
+    "side_of_street": "W",
+    "from_street": "38 AVENUE",
+    "to_street": "39 AVENUE",
+    "lat": "40.7537689440959",
+    "long": "-73.9343095045563",
+    "x": "1002450.02264306",
+    "y": "213901.858991399",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9343095045563,
+        40.7537689440959
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "16858",
+    ":@computed_region_f5dn_yrer": "39",
+    ":@computed_region_yeji_bk3q": "3",
+    ":@computed_region_92fq_4b7q": "33",
+    ":@computed_region_sbqj_enih": "72"
+  },
+  {
+    "objectid": "394",
+    "meter_number": "3071371",
+    "status": "Active",
+    "pay_by_cell_number": "307040",
+    "meter_hours": "2HR Pas Mon-Sat 0800-1900",
+    "facility": "On Street",
+    "borough": "Brooklyn",
+    "on_street": "86 STREET",
+    "side_of_street": "N",
+    "from_street": "BAY 35 STREET",
+    "to_street": "24 AVENUE",
+    "lat": "40.5995667655985",
+    "long": "-73.9897518409343",
+    "x": "987095.898823798",
+    "y": "157714.908373401",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9897518409343,
+        40.5995667655985
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "17616",
+    ":@computed_region_f5dn_yrer": "1",
+    ":@computed_region_yeji_bk3q": "2",
+    ":@computed_region_92fq_4b7q": "45",
+    ":@computed_region_sbqj_enih": "37"
+  },
+  {
+    "objectid": "687",
+    "meter_number": "4283030",
+    "status": "Active",
+    "pay_by_cell_number": "442513",
+    "meter_hours": "2HR Pas Mon-Sat 0900-1900",
+    "facility": "On Street",
+    "borough": "Queens",
+    "on_street": "45 AVENUE",
+    "side_of_street": "S",
+    "from_street": "203 STREET",
+    "to_street": "204 STREET",
+    "lat": "40.7574267385996",
+    "long": "-73.7798190916997",
+    "x": "1045249.29071888",
+    "y": "215304.350937054",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.7798190916997,
+        40.7574267385996
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "14196",
+    ":@computed_region_f5dn_yrer": "26",
+    ":@computed_region_yeji_bk3q": "3",
+    ":@computed_region_92fq_4b7q": "20",
+    ":@computed_region_sbqj_enih": "69"
+  },
+  {
+    "objectid": "9089",
+    "meter_number": "1208038",
+    "status": "Active",
+    "pay_by_cell_number": "111322",
+    "meter_hours": "2HR Pas Mon-Sat 0800-1900",
+    "facility": "On Street",
+    "borough": "Manhattan",
+    "on_street": "3 AVENUE",
+    "side_of_street": "W",
+    "from_street": "EAST 92 STREET",
+    "to_street": "EAST 93 STREET",
+    "lat": "40.7829870426787",
+    "long": "-73.9510839305242",
+    "x": "997796.603800312",
+    "y": "224543.940397471",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9510839305242,
+        40.7829870426787
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "10099",
+    ":@computed_region_f5dn_yrer": "23",
+    ":@computed_region_yeji_bk3q": "4",
+    ":@computed_region_92fq_4b7q": "1",
+    ":@computed_region_sbqj_enih": "11"
+  },
+  {
+    "objectid": "12454",
+    "meter_number": "4213016",
+    "status": "Active",
+    "pay_by_cell_number": "441246",
+    "meter_hours": "2HR Pas Mon-Sat 0900-1900",
+    "facility": "On Street",
+    "borough": "Queens",
+    "on_street": "41 AVENUE",
+    "side_of_street": "S",
+    "from_street": "213 STREET",
+    "to_street": "BELL BOULEVARD",
+    "lat": "40.7635159801763",
+    "long": "-73.771414966568",
+    "x": "1047571.78935473",
+    "y": "217528.817616731",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.771414966568,
+        40.7635159801763
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "14196",
+    ":@computed_region_f5dn_yrer": "26",
+    ":@computed_region_yeji_bk3q": "3",
+    ":@computed_region_92fq_4b7q": "20",
+    ":@computed_region_sbqj_enih": "69"
+  },
+  {
+    "objectid": "1912",
+    "meter_number": "3063023",
+    "status": "Active",
+    "pay_by_cell_number": "318845",
+    "meter_hours": "2HR Pas Mon-Sat 0800-1900",
+    "facility": "On Street",
+    "borough": "Brooklyn",
+    "on_street": "AVENUE Z",
+    "side_of_street": "N",
+    "from_street": "EAST 7 STREET",
+    "to_street": "CONEY ISLAND AVENUE",
+    "lat": "40.5873278339836",
+    "long": "-73.9606907387151",
+    "x": "995168.12513338",
+    "y": "153258.238152891",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9606907387151,
+        40.5873278339836
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "13826",
+    ":@computed_region_f5dn_yrer": "21",
+    ":@computed_region_yeji_bk3q": "2",
+    ":@computed_region_92fq_4b7q": "15",
+    ":@computed_region_sbqj_enih": "35"
+  },
+  {
+    "objectid": "9833",
+    "meter_number": "1389693",
+    "status": "Active",
+    "pay_by_cell_number": "114861",
+    "meter_hours": "2HR Pas Mon-Sat 0900-1900",
+    "facility": "On Street",
+    "borough": "Manhattan",
+    "on_street": "AMSTERDAM AVENUE",
+    "side_of_street": "E",
+    "from_street": "WEST 107 STREET",
+    "to_street": "WEST 108 STREET",
+    "lat": "40.8014333842452",
+    "long": "-73.9648567831831",
+    "x": "993979.713796303",
+    "y": "231262.748810232",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9648567831831,
+        40.8014333842452
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "12422",
+    ":@computed_region_f5dn_yrer": "20",
+    ":@computed_region_yeji_bk3q": "4",
+    ":@computed_region_92fq_4b7q": "23",
+    ":@computed_region_sbqj_enih": "15"
+  },
+  {
+    "objectid": "4455",
+    "meter_number": "3463002",
+    "status": "Active",
+    "pay_by_cell_number": "309133",
+    "meter_hours": "2HR Pas Mon-Sat 0830-1900",
+    "facility": "On Street",
+    "borough": "Brooklyn",
+    "on_street": "13 AVENUE",
+    "side_of_street": "W",
+    "from_street": "70 STREET",
+    "to_street": "71 STREET",
+    "lat": "40.6229204729342",
+    "long": "-74.0048100436311",
+    "x": "982914.725099549",
+    "y": "166223.142013058",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -74.0048100436311,
+        40.6229204729342
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "13511",
+    ":@computed_region_f5dn_yrer": "10",
+    ":@computed_region_yeji_bk3q": "2",
+    ":@computed_region_92fq_4b7q": "44",
+    ":@computed_region_sbqj_enih": "41"
+  },
+  {
+    "objectid": "11294",
+    "meter_number": "1223002",
+    "status": "Active",
+    "pay_by_cell_number": "112377",
+    "meter_hours": "2HR Pas Mon-Sat 0900-1900",
+    "facility": "On Street",
+    "borough": "Manhattan",
+    "on_street": "WEST 161 STREET",
+    "side_of_street": "S",
+    "from_street": "BROADWAY",
+    "to_street": "FT WASHINGTON AVENUE",
+    "lat": "40.8367397065114",
+    "long": "-73.9435996140944",
+    "x": "999856.668249726",
+    "y": "244129.188956559",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9435996140944,
+        40.8367397065114
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "13090",
+    ":@computed_region_f5dn_yrer": "47",
+    ":@computed_region_yeji_bk3q": "4",
+    ":@computed_region_92fq_4b7q": "23",
+    ":@computed_region_sbqj_enih": "21"
+  },
+  {
+    "objectid": "4601",
+    "meter_number": "3223010",
+    "status": "Active",
+    "pay_by_cell_number": "310900",
+    "meter_hours": "2HR Pas Mon-Sat 0830-1900",
+    "facility": "On Street",
+    "borough": "Brooklyn",
+    "on_street": "MANHATTAN AVENUE",
+    "side_of_street": "W",
+    "from_street": "DRIGGS AVENUE",
+    "to_street": "NASSAU AVENUE",
+    "lat": "40.7232282481372",
+    "long": "-73.9505494846225",
+    "x": "997956.901708052",
+    "y": "202771.962287977",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9505494846225,
+        40.7232282481372
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "18182",
+    ":@computed_region_f5dn_yrer": "36",
+    ":@computed_region_yeji_bk3q": "2",
+    ":@computed_region_92fq_4b7q": "38",
+    ":@computed_region_sbqj_enih": "57"
+  },
+  {
+    "objectid": "7970",
+    "meter_number": "3602950",
+    "status": "Active",
+    "pay_by_cell_number": "339313",
+    "meter_hours": "2HR Pas Mon-Sat 0900-1900",
+    "facility": "On Street",
+    "borough": "Brooklyn",
+    "on_street": "EAST 4 STREET",
+    "side_of_street": "E",
+    "from_street": "CORTELYOU ROAD",
+    "to_street": "DITMAS AVENUE",
+    "lat": "40.6360869759495",
+    "long": "-73.9750192133676",
+    "x": "991183.3335623",
+    "y": "171021.002824143",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9750192133676,
+        40.6360869759495
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "17620",
+    ":@computed_region_f5dn_yrer": "2",
+    ":@computed_region_yeji_bk3q": "2",
+    ":@computed_region_92fq_4b7q": "27",
+    ":@computed_region_sbqj_enih": "39"
+  },
+  {
+    "objectid": "11501",
+    "meter_number": "4273012",
+    "status": "Active",
+    "pay_by_cell_number": "456860",
+    "meter_hours": "2HR Pas Mon-Sat 0800-1900",
+    "facility": "On Street",
+    "borough": "Queens",
+    "on_street": "NORTHERN BOULEVARD",
+    "side_of_street": "S",
+    "from_street": "105 STREET",
+    "to_street": "106 STREET",
+    "lat": "40.7576490285419",
+    "long": "-73.8631430710559",
+    "x": "1022164.97271439",
+    "y": "215338.293782562",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.8631430710559,
+        40.7576490285419
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "14510",
+    ":@computed_region_f5dn_yrer": "65",
+    ":@computed_region_yeji_bk3q": "3",
+    ":@computed_region_92fq_4b7q": "21",
+    ":@computed_region_sbqj_enih": "73"
+  },
+  {
+    "objectid": "11927",
+    "meter_number": "2233055",
+    "status": "Active",
+    "pay_by_cell_number": "214509",
+    "meter_hours": "2HR Pas Mon-Sat 0900-1900",
+    "facility": "On Street",
+    "borough": "Bronx",
+    "on_street": "BURKE AVENUE",
+    "side_of_street": "N",
+    "from_street": "HOLLAND AVENUE",
+    "to_street": "WALLACE AVENUE",
+    "lat": "40.8714796679916",
+    "long": "-73.8647319157754",
+    "x": "1021660.75587505",
+    "y": "256810.146862313",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.8647319157754,
+        40.8714796679916
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "11605",
+    ":@computed_region_f5dn_yrer": "29",
+    ":@computed_region_yeji_bk3q": "5",
+    ":@computed_region_92fq_4b7q": "22",
+    ":@computed_region_sbqj_enih": "30"
+  },
+  {
+    "objectid": "3296",
+    "meter_number": "3193100",
+    "status": "Active",
+    "pay_by_cell_number": "332382",
+    "meter_hours": "2HR Pas Mon-Sat 0900-1900",
+    "facility": "On Street",
+    "borough": "Brooklyn",
+    "on_street": "BROADWAY",
+    "side_of_street": "E",
+    "from_street": "DODWORTH STREET",
+    "to_street": "DEKALB AVENUE",
+    "lat": "40.6942040973243",
+    "long": "-73.9301855321564",
+    "x": "1003609.89433905",
+    "y": "192201.434872642",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9301855321564,
+        40.6942040973243
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "18181",
+    ":@computed_region_f5dn_yrer": "42",
+    ":@computed_region_yeji_bk3q": "2",
+    ":@computed_region_92fq_4b7q": "30",
+    ":@computed_region_sbqj_enih": "53"
+  },
+  {
+    "objectid": "2783",
+    "meter_number": "2262731",
+    "status": "Active",
+    "pay_by_cell_number": "210325",
+    "meter_hours": "4HR Pas Mon-Sat 0800-2000",
+    "facility": "On Street",
+    "borough": "Bronx",
+    "on_street": "MANHATTAN COLLEGE PARKWAY",
+    "side_of_street": "N",
+    "from_street": "POST ROAD",
+    "to_street": "BROADWAY",
+    "lat": "40.8908872327127",
+    "long": "-73.8982116094116",
+    "x": "1012393.14908221",
+    "y": "263868.565816313",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.8982116094116,
+        40.8908872327127
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "11609",
+    ":@computed_region_f5dn_yrer": "48",
+    ":@computed_region_yeji_bk3q": "5",
+    ":@computed_region_92fq_4b7q": "40",
+    ":@computed_region_sbqj_enih": "33"
+  },
+  {
+    "objectid": "15262",
+    "meter_number": "4103002",
+    "status": "Active",
+    "pay_by_cell_number": "456958",
+    "meter_hours": "2HR Pas Mon-Sat 0830-1900",
+    "facility": "On Street",
+    "borough": "Queens",
+    "on_street": "BEACH 116 STREET",
+    "side_of_street": "E",
+    "from_street": "ROCKAWAY BEACH BOULEVARD",
+    "to_street": "NEWPORT AVENUE",
+    "lat": "40.5805865972505",
+    "long": "-73.8376464311452",
+    "x": "1029348.13977847",
+    "y": "150841.579600394",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.8376464311452,
+        40.5805865972505
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "20532",
+    ":@computed_region_f5dn_yrer": "51",
+    ":@computed_region_yeji_bk3q": "3",
+    ":@computed_region_92fq_4b7q": "41",
+    ":@computed_region_sbqj_enih": "58"
+  },
+  {
+    "objectid": "14848",
+    "meter_number": "4512446",
+    "status": "Active",
+    "pay_by_cell_number": "429694",
+    "meter_hours": "2HR Pas Mon-Fri 0800-1900",
+    "facility": "On Street",
+    "borough": "Queens",
+    "on_street": "MAIN STREET",
+    "side_of_street": "E",
+    "from_street": "MELBOURNE AVENUE",
+    "to_street": "68 AVENUE",
+    "lat": "40.7335705818058",
+    "long": "-73.8251281335798",
+    "x": "1032714.16716714",
+    "y": "206584.502235055",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.8251281335798,
+        40.7335705818058
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "14509",
+    ":@computed_region_f5dn_yrer": "25",
+    ":@computed_region_yeji_bk3q": "3",
+    ":@computed_region_92fq_4b7q": "24",
+    ":@computed_region_sbqj_enih": "65"
+  },
+  {
+    "objectid": "13383",
+    "meter_number": "4303040",
+    "status": "Inactive",
+    "pay_by_cell_number": "407080",
+    "meter_hours": "2HR Pas Mon-Sat 0830-1900",
+    "facility": "On Street",
+    "borough": "Queens",
+    "on_street": "JAMAICA AVENUE",
+    "side_of_street": "S",
+    "from_street": "215 STREET",
+    "to_street": "215 PLACE",
+    "lat": "40.7170802294529",
+    "long": "-73.740397362817",
+    "x": "1056214.28683347",
+    "y": "200634.81794022",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.740397362817,
+        40.7170802294529
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "24337",
+    ":@computed_region_f5dn_yrer": "63",
+    ":@computed_region_yeji_bk3q": "3",
+    ":@computed_region_92fq_4b7q": "6",
+    ":@computed_region_sbqj_enih": "63"
+  },
+  {
+    "objectid": "12829",
+    "meter_number": "4093032",
+    "status": "Active",
+    "pay_by_cell_number": "401732",
+    "meter_hours": "2HR Pas Mon-Sat 0800-1900",
+    "facility": "On Street",
+    "borough": "Queens",
+    "on_street": "SENECA AVENUE",
+    "side_of_street": "W",
+    "from_street": "CORNELIA STREET",
+    "to_street": "CATALPA AVENUE",
+    "lat": "40.7008546898379",
+    "long": "-73.9045077610954",
+    "x": "1010727.82236038",
+    "y": "194631.160000056",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9045077610954,
+        40.7008546898379
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "15310",
+    ":@computed_region_f5dn_yrer": "54",
+    ":@computed_region_yeji_bk3q": "3",
+    ":@computed_region_92fq_4b7q": "30",
+    ":@computed_region_sbqj_enih": "62"
+  },
+  {
+    "objectid": "7248",
+    "meter_number": "3543043",
+    "status": "Active",
+    "pay_by_cell_number": "323239",
+    "meter_hours": "2HR Pas Mon-Sat 0900-1900",
+    "facility": "On Street",
+    "borough": "Brooklyn",
+    "on_street": "WEST 6 STREET",
+    "side_of_street": "W",
+    "from_street": "AVENUE U",
+    "to_street": "LAKE PLACE",
+    "lat": "40.5962782339839",
+    "long": "-73.9775712016052",
+    "x": "990478.75131005",
+    "y": "156517.443248644",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9775712016052,
+        40.5962782339839
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "18183",
+    ":@computed_region_f5dn_yrer": "32",
+    ":@computed_region_yeji_bk3q": "2",
+    ":@computed_region_92fq_4b7q": "45",
+    ":@computed_region_sbqj_enih": "36"
+  },
+  {
+    "objectid": "1041",
+    "meter_number": "4453006",
+    "status": "Active",
+    "pay_by_cell_number": "466728",
+    "meter_hours": "2HR Pas Mon-Sat 0830-1900",
+    "facility": "On Street",
+    "borough": "Queens",
+    "on_street": "108 STREET",
+    "side_of_street": "W",
+    "from_street": "64 ROAD",
+    "to_street": "65 AVENUE",
+    "lat": "40.7319261237356",
+    "long": "-73.8492588892429",
+    "x": "1026027.5830994",
+    "y": "205972.946043476",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.8492588892429,
+        40.7319261237356
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "14786",
+    ":@computed_region_f5dn_yrer": "40",
+    ":@computed_region_yeji_bk3q": "3",
+    ":@computed_region_92fq_4b7q": "28",
+    ":@computed_region_sbqj_enih": "70"
+  },
+  {
+    "objectid": "6896",
+    "meter_number": "4293110",
+    "status": "Active",
+    "pay_by_cell_number": "452561",
+    "meter_hours": "2HR Pas Mon-Sat 0830-1900",
+    "facility": "On Street",
+    "borough": "Queens",
+    "on_street": "101 AVENUE",
+    "side_of_street": "N",
+    "from_street": "88 STREET",
+    "to_street": "89 STREET",
+    "lat": "40.682801051802",
+    "long": "-73.8513899823405",
+    "x": "1025467.31945613",
+    "y": "188074.220358059",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.8513899823405,
+        40.682801051802
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "24012",
+    ":@computed_region_f5dn_yrer": "46",
+    ":@computed_region_yeji_bk3q": "3",
+    ":@computed_region_92fq_4b7q": "41",
+    ":@computed_region_sbqj_enih": "60"
+  },
+  {
+    "objectid": "10627",
+    "meter_number": "1283008",
+    "status": "Inactive",
+    "pay_by_cell_number": "112694",
+    "meter_hours": "2HR Pas Mon-Sat 0830-1900",
+    "facility": "On Street",
+    "borough": "Manhattan",
+    "on_street": "WEST 116 STREET",
+    "side_of_street": "S",
+    "from_street": "ST NICHOLAS AVENUE",
+    "to_street": "FREDERICK DOUGLASS BOULEVARD",
+    "lat": "40.8042085649888",
+    "long": "-73.9550874753258",
+    "x": "996683.915408894",
+    "y": "232275.080446973",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9550874753258,
+        40.8042085649888
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "12423",
+    ":@computed_region_f5dn_yrer": "18",
+    ":@computed_region_yeji_bk3q": "4",
+    ":@computed_region_92fq_4b7q": "36",
+    ":@computed_region_sbqj_enih": "18"
+  },
+  {
+    "objectid": "9072",
+    "meter_number": "4443124",
+    "status": "Active",
+    "pay_by_cell_number": "443561",
+    "meter_hours": "2HR Pas Mon-Sat 0900-1900",
+    "facility": "On Street",
+    "borough": "Queens",
+    "on_street": "CROSS BAY BOULEVARD",
+    "side_of_street": "W",
+    "from_street": "159 AVENUE",
+    "to_street": "160 AVENUE",
+    "lat": "40.6586795983478",
+    "long": "-73.8399520784106",
+    "x": "1028655.70087464",
+    "y": "179291.69297564",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.8399520784106,
+        40.6586795983478
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "15314",
+    ":@computed_region_f5dn_yrer": "62",
+    ":@computed_region_yeji_bk3q": "3",
+    ":@computed_region_92fq_4b7q": "41",
+    ":@computed_region_sbqj_enih": "64"
+  },
+  {
+    "objectid": "1110",
+    "meter_number": "4523019",
+    "status": "Active",
+    "pay_by_cell_number": "464036",
+    "meter_hours": "2HR Pas Mon-Sat 0900-1900",
+    "facility": "On Street",
+    "borough": "Queens",
+    "on_street": "74 STREET",
+    "side_of_street": "E",
+    "from_street": "66 DRIVE",
+    "to_street": "METROPOLITAN AVENUE",
+    "lat": "40.713019250628",
+    "long": "-73.878360999035",
+    "x": "1017971.56541881",
+    "y": "199072.056301981",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.878360999035,
+        40.713019250628
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "15309",
+    ":@computed_region_f5dn_yrer": "54",
+    ":@computed_region_yeji_bk3q": "3",
+    ":@computed_region_92fq_4b7q": "34",
+    ":@computed_region_sbqj_enih": "62"
+  },
+  {
+    "objectid": "13539",
+    "meter_number": "4383131",
+    "status": "Inactive",
+    "pay_by_cell_number": "433213",
+    "meter_hours": "2HR Pas Mon-Sat 0900-1900",
+    "facility": "On Street",
+    "borough": "Queens",
+    "on_street": "150 STREET",
+    "side_of_street": "W",
+    "from_street": "14 AVENUE",
+    "to_street": "CROSS ISLAND PARKWAY",
+    "lat": "40.7884857721405",
+    "long": "-73.8137290310853",
+    "x": "1035830.77674755",
+    "y": "226598.374936894",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.8137290310853,
+        40.7884857721405
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "14192",
+    ":@computed_region_f5dn_yrer": "22",
+    ":@computed_region_yeji_bk3q": "3",
+    ":@computed_region_92fq_4b7q": "20",
+    ":@computed_region_sbqj_enih": "67"
+  },
+  {
+    "objectid": "13648",
+    "meter_number": "3593032",
+    "status": "Inactive",
+    "pay_by_cell_number": "327729",
+    "meter_hours": "2HR Pas Mon-Sat 0900-1900",
+    "facility": "On Street",
+    "borough": "Brooklyn",
+    "on_street": "UTICA AVENUE",
+    "side_of_street": "E",
+    "from_street": "AVENUE H",
+    "to_street": "AVENUE I",
+    "lat": "40.6324029700898",
+    "long": "-73.9282028028277",
+    "x": "1004178.16944923",
+    "y": "169685.998604387",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9282028028277,
+        40.6324029700898
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "13825",
+    ":@computed_region_f5dn_yrer": "5",
+    ":@computed_region_yeji_bk3q": "2",
+    ":@computed_region_92fq_4b7q": "8",
+    ":@computed_region_sbqj_enih": "38"
+  },
+  {
+    "objectid": "14496",
+    "meter_number": "4043004",
+    "status": "Inactive",
+    "pay_by_cell_number": "402286",
+    "meter_hours": "2 HR Pas Mon-Sat 0730-1900",
+    "facility": "On Street",
+    "borough": "Queens",
+    "on_street": "QUEENS BOULEVARD",
+    "side_of_street": "N",
+    "from_street": "73 ROAD",
+    "to_street": "75 AVENUE",
+    "lat": "40.7186387364905",
+    "long": "-73.8380159443714",
+    "x": "1029152.49023539",
+    "y": "201137.509848222",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.8380159443714,
+        40.7186387364905
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "14786",
+    ":@computed_region_f5dn_yrer": "40",
+    ":@computed_region_yeji_bk3q": "3",
+    ":@computed_region_92fq_4b7q": "28",
+    ":@computed_region_sbqj_enih": "70"
+  },
+  {
+    "objectid": "2894",
+    "meter_number": "1348091",
+    "status": "Active",
+    "pay_by_cell_number": "110689",
+    "meter_hours": "2HR Pas Mon-Sat 0800-1900",
+    "facility": "On Street",
+    "borough": "Manhattan",
+    "on_street": "5 AVENUE",
+    "side_of_street": "E",
+    "from_street": "EAST 102 STREET",
+    "to_street": "EAST 103 STREET",
+    "lat": "40.7919817609802",
+    "long": "-73.9526984168162",
+    "x": "997347.725432977",
+    "y": "227820.77833198",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9526984168162,
+        40.7919817609802
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "12426",
+    ":@computed_region_f5dn_yrer": "7",
+    ":@computed_region_yeji_bk3q": "4",
+    ":@computed_region_92fq_4b7q": "35",
+    ":@computed_region_sbqj_enih": "14"
+  },
+  {
+    "objectid": "6658",
+    "meter_number": "1193074",
+    "status": "Inactive",
+    "pay_by_cell_number": "104780",
+    "meter_hours": "3HR Com Mon-Sat 1000-1900",
+    "facility": "On Street",
+    "borough": "Manhattan",
+    "on_street": "LEXINGTON AVENUE",
+    "side_of_street": "W",
+    "from_street": "EAST 63 STREET",
+    "to_street": "EAST 64 STREET",
+    "lat": "40.7649275337634",
+    "long": "-73.9663230266492",
+    "x": "993578.884545475",
+    "y": "217962.267209142",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9663230266492,
+        40.7649275337634
+      ]
+    },
+    ":@computed_region_efsh_h5xi": "10090",
+    ":@computed_region_f5dn_yrer": "23",
+    ":@computed_region_yeji_bk3q": "4",
+    ":@computed_region_92fq_4b7q": "51",
+    ":@computed_region_sbqj_enih": "11"
+  }
+]

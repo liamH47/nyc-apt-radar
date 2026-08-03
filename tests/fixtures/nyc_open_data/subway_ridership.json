@@ -1,0 +1,602 @@
+[
+  {
+    "transit_timestamp": "2025-05-23T00:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "100",
+    "station_complex": "Hewes St (M,J)",
+    "borough": "Brooklyn",
+    "payment_method": "omny",
+    "fare_class_category": "OMNY - Full Fare",
+    "ridership": "12.0",
+    "transfers": "0.0",
+    "latitude": "40.70687",
+    "longitude": "-73.95343",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.95343,
+        40.70687
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T00:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "135",
+    "station_complex": "Livonia Av (L)",
+    "borough": "Brooklyn",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Full Fare",
+    "ridership": "1.0",
+    "transfers": "1.0",
+    "latitude": "40.66404",
+    "longitude": "-73.90057",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.90057,
+        40.66404
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T00:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "138",
+    "station_complex": "Canarsie-Rockaway Pkwy (L)",
+    "borough": "Brooklyn",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Full Fare",
+    "ridership": "7.0",
+    "transfers": "1.0",
+    "latitude": "40.646652",
+    "longitude": "-73.90185",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.90185,
+        40.646652
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T00:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "152",
+    "station_complex": "135 St (C,B)",
+    "borough": "Manhattan",
+    "payment_method": "omny",
+    "fare_class_category": "OMNY - Students",
+    "ridership": "3.0",
+    "transfers": "0.0",
+    "latitude": "40.817894",
+    "longitude": "-73.94765",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.94765,
+        40.817894
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T00:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "17",
+    "station_complex": "Prince St (R,W)",
+    "borough": "Manhattan",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Full Fare",
+    "ridership": "5.0",
+    "transfers": "0.0",
+    "latitude": "40.72433",
+    "longitude": "-73.9977",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.9977,
+        40.72433
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T00:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "297",
+    "station_complex": "215 St (1)",
+    "borough": "Manhattan",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Other",
+    "ridership": "1.0",
+    "transfers": "0.0",
+    "latitude": "40.869446",
+    "longitude": "-73.915276",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.915276,
+        40.869446
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T00:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "320",
+    "station_complex": "23 St (1)",
+    "borough": "Manhattan",
+    "payment_method": "omny",
+    "fare_class_category": "OMNY - Full Fare",
+    "ridership": "76.0",
+    "transfers": "0.0",
+    "latitude": "40.74408",
+    "longitude": "-73.99566",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.99566,
+        40.74408
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T00:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "356",
+    "station_complex": "Church Av (2,5)",
+    "borough": "Brooklyn",
+    "payment_method": "omny",
+    "fare_class_category": "OMNY - Full Fare",
+    "ridership": "9.0",
+    "transfers": "1.0",
+    "latitude": "40.650845",
+    "longitude": "-73.94958",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.94958,
+        40.650845
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T00:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "430",
+    "station_complex": "Simpson St (2,5)",
+    "borough": "Bronx",
+    "payment_method": "omny",
+    "fare_class_category": "OMNY - Fair Fare",
+    "ridership": "1.0",
+    "transfers": "0.0",
+    "latitude": "40.824074",
+    "longitude": "-73.89307",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.89307,
+        40.824074
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T00:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "449",
+    "station_complex": "111 St (7)",
+    "borough": "Queens",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Unlimited 7-Day",
+    "ridership": "5.0",
+    "transfers": "0.0",
+    "latitude": "40.75173",
+    "longitude": "-73.85533",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.85533,
+        40.75173
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T00:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "476",
+    "station_complex": "86 St (Q)",
+    "borough": "Manhattan",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Unlimited 7-Day",
+    "ridership": "4.0",
+    "transfers": "0.0",
+    "latitude": "40.77789",
+    "longitude": "-73.95179",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.95179,
+        40.77789
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T00:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "476",
+    "station_complex": "86 St (Q)",
+    "borough": "Manhattan",
+    "payment_method": "omny",
+    "fare_class_category": "OMNY - Full Fare",
+    "ridership": "39.0",
+    "transfers": "1.0",
+    "latitude": "40.77789",
+    "longitude": "-73.95179",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.95179,
+        40.77789
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T00:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "602",
+    "station_complex": "14 St-Union Sq (4,5,6,L,N,Q,R,W)",
+    "borough": "Manhattan",
+    "payment_method": "omny",
+    "fare_class_category": "OMNY - Students",
+    "ridership": "23.0",
+    "transfers": "0.0",
+    "latitude": "40.735065",
+    "longitude": "-73.99042",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.99042,
+        40.735065
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T01:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "123",
+    "station_complex": "Grand St (L)",
+    "borough": "Brooklyn",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Unlimited 30-Day",
+    "ridership": "1.0",
+    "transfers": "0.0",
+    "latitude": "40.711926",
+    "longitude": "-73.94067",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.94067,
+        40.711926
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T01:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "181",
+    "station_complex": "Utica Av (A,C)",
+    "borough": "Brooklyn",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Unlimited 30-Day",
+    "ridership": "1.0",
+    "transfers": "0.0",
+    "latitude": "40.679363",
+    "longitude": "-73.93073",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.93073,
+        40.679363
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T01:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "305",
+    "station_complex": "137 St-City College (1)",
+    "borough": "Manhattan",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Full Fare",
+    "ridership": "1.0",
+    "transfers": "0.0",
+    "latitude": "40.822006",
+    "longitude": "-73.953674",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.953674,
+        40.822006
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T01:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "306",
+    "station_complex": "125 St (1)",
+    "borough": "Manhattan",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Other",
+    "ridership": "6.0",
+    "transfers": "0.0",
+    "latitude": "40.815582",
+    "longitude": "-73.958374",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.958374,
+        40.815582
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T01:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "312",
+    "station_complex": "79 St (1)",
+    "borough": "Manhattan",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Full Fare",
+    "ridership": "1.0",
+    "transfers": "0.0",
+    "latitude": "40.783936",
+    "longitude": "-73.97992",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.97992,
+        40.783936
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T01:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "318",
+    "station_complex": "34 St-Penn Station (1,2,3)",
+    "borough": "Manhattan",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Fair Fare",
+    "ridership": "6.0",
+    "transfers": "0.0",
+    "latitude": "40.750374",
+    "longitude": "-73.99106",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.99106,
+        40.750374
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T01:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "328",
+    "station_complex": "WTC Cortlandt (1)",
+    "borough": "Manhattan",
+    "payment_method": "omny",
+    "fare_class_category": "OMNY - Full Fare",
+    "ridership": "19.0",
+    "transfers": "0.0",
+    "latitude": "40.711834",
+    "longitude": "-74.01219",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -74.01219,
+        40.711834
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T01:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "379",
+    "station_complex": "Mosholu Pkwy (4)",
+    "borough": "Bronx",
+    "payment_method": "omny",
+    "fare_class_category": "OMNY - Full Fare",
+    "ridership": "5.0",
+    "transfers": "0.0",
+    "latitude": "40.87975",
+    "longitude": "-73.88466",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.88466,
+        40.87975
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T01:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "404",
+    "station_complex": "28 St (6)",
+    "borough": "Manhattan",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Full Fare",
+    "ridership": "3.0",
+    "transfers": "0.0",
+    "latitude": "40.74307",
+    "longitude": "-73.98426",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.98426,
+        40.74307
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T01:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "59",
+    "station_complex": "9 Av (D)",
+    "borough": "Brooklyn",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Full Fare",
+    "ridership": "3.0",
+    "transfers": "1.0",
+    "latitude": "40.646294",
+    "longitude": "-73.99432",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.99432,
+        40.646294
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T01:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "611",
+    "station_complex": "Times Sq-42 St/Port Authority Bus Terminal (1,2,3,7,A,C,E,N,Q,R,W,S)",
+    "borough": "Manhattan",
+    "payment_method": "omny",
+    "fare_class_category": "OMNY - Fair Fare",
+    "ridership": "15.0",
+    "transfers": "1.0",
+    "latitude": "40.755745",
+    "longitude": "-73.98758",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.98758,
+        40.755745
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T01:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "617",
+    "station_complex": "Atlantic Av-Barclays Ctr (2,3,4,5,B,D,N,Q,R)",
+    "borough": "Brooklyn",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Unlimited 7-Day",
+    "ridership": "11.0",
+    "transfers": "0.0",
+    "latitude": "40.684162",
+    "longitude": "-73.97779",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.97779,
+        40.684162
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T01:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "79",
+    "station_complex": "86 St (N)",
+    "borough": "Brooklyn",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Other",
+    "ridership": "3.0",
+    "transfers": "1.0",
+    "latitude": "40.59272",
+    "longitude": "-73.97823",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.97823,
+        40.59272
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T01:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "97",
+    "station_complex": "Myrtle Av (M,J,Z)",
+    "borough": "Brooklyn",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Fair Fare",
+    "ridership": "1.0",
+    "transfers": "0.0",
+    "latitude": "40.69721",
+    "longitude": "-73.93565",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.93565,
+        40.69721
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T01:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "97",
+    "station_complex": "Myrtle Av (M,J,Z)",
+    "borough": "Brooklyn",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Unlimited 30-Day",
+    "ridership": "1.0",
+    "transfers": "0.0",
+    "latitude": "40.69721",
+    "longitude": "-73.93565",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.93565,
+        40.69721
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T02:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "13",
+    "station_complex": "28 St (R,W)",
+    "borough": "Manhattan",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Unlimited 30-Day",
+    "ridership": "1.0",
+    "transfers": "0.0",
+    "latitude": "40.745495",
+    "longitude": "-73.98869",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.98869,
+        40.745495
+      ]
+    }
+  },
+  {
+    "transit_timestamp": "2025-05-23T02:00:00.000",
+    "transit_mode": "subway",
+    "station_complex_id": "165",
+    "station_complex": "23 St (C,E)",
+    "borough": "Manhattan",
+    "payment_method": "metrocard",
+    "fare_class_category": "Metrocard - Seniors & Disability",
+    "ridership": "1.0",
+    "transfers": "0.0",
+    "latitude": "40.745907",
+    "longitude": "-73.99804",
+    "georeference": {
+      "type": "Point",
+      "coordinates": [
+        -73.99804,
+        40.745907
+      ]
+    }
+  }
+]

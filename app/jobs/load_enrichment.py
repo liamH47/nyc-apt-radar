@@ -4,15 +4,13 @@ transit-proximity and parking-ease scores. Scheduled weekly, not nightly
 (see infra/ofelia/config.ini) — this data barely changes day to day.
 """
 
-import csv
-import io
 import logging
 import math
-import zipfile
 from typing import Any
 
 import httpx
 
+from app.clients.mta_gtfs import fetch_stops
 from app.db.models import (
     Neighborhood,
     NeighborhoodScore,
@@ -25,14 +23,12 @@ from app.pipeline_run import get_or_create_run, log_event, stage
 
 logger = logging.getLogger(__name__)
 
-MTA_GTFS_URL = "http://web.mta.info/developers/data/nyct/subway/google_transit.zip"
-
-# NYC Open Data (Socrata) dataset for DOT parking regulations. Verify the
-# actual dataset ID against data.cityofnewyork.us before relying on this in
-# production — left as a clearly-flagged placeholder rather than a guessed ID.
-NYC_OPEN_DATA_PARKING_DATASET_URL = (
-    "https://data.cityofnewyork.us/resource/REPLACE_WITH_VERIFIED_DATASET_ID.json"
-)
+# NYC Open Data (Socrata): "Parking Regulation Locations and Signs" (DOT,
+# free/no-auth, daily updates, ~441K rows). Verified this session — see
+# docs/local-data-phase.md. Note this fetch only ever requests one page of
+# 5000 rows (a small fraction of the full dataset); app/jobs/load_parking.py
+# supersedes this with the paginated app/clients/nyc_open_data.py client.
+NYC_OPEN_DATA_PARKING_DATASET_URL = "https://data.cityofnewyork.us/resource/nfid-uabd.json"
 
 
 def load_transit_stations(session: Any) -> int:
@@ -41,24 +37,12 @@ def load_transit_stations(session: Any) -> int:
         logger.info("transit_stations already loaded (%d rows), skipping refetch", existing)
         return 0
 
-    response = httpx.get(MTA_GTFS_URL, timeout=30.0, follow_redirects=True)
-    response.raise_for_status()
-
     loaded = 0
-    with zipfile.ZipFile(io.BytesIO(response.content)) as archive, archive.open("stops.txt") as fh:
-        reader = csv.DictReader(io.TextIOWrapper(fh, encoding="utf-8-sig"))
-        for row in reader:
-            if not row.get("stop_lat") or not row.get("stop_lon"):
-                continue
-            session.add(
-                TransitStation(
-                    gtfs_stop_id=row["stop_id"],
-                    name=row["stop_name"],
-                    lat=float(row["stop_lat"]),
-                    lon=float(row["stop_lon"]),
-                )
-            )
-            loaded += 1
+    for stop in fetch_stops():
+        session.add(
+            TransitStation(gtfs_stop_id=stop.stop_id, name=stop.name, lat=stop.lat, lon=stop.lon)
+        )
+        loaded += 1
     return loaded
 
 
@@ -151,7 +135,7 @@ def main() -> None:
                     run,
                     "load_enrichment",
                     "warn",
-                    "parking regulations dataset URL is a placeholder — no data loaded",
+                    "parking regulations dataset unreachable or empty — no data loaded",
                 )
             session.flush()
             scores_computed = compute_neighborhood_scores(session, str(run.id))
